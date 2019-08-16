@@ -55,7 +55,7 @@ To supply the SDK configuration via a file, create a `secrets.json` in the `test
 The tutorials can be run as tests from within the [`sdk`](https://github.com/finbourne/lusid-sdk-csharp-preview/tree/master/sdk) folder using the following command:
 
 ```
-$ dotnet testdotnet -v n
+$ dotnet test -v n
 ```
 
 ### Docker
