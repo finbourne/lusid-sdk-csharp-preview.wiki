@@ -1,7 +1,7 @@
 # Getting Started
 
 * [Installing the SDK](https://github.com/finbourne/lusid-sdk-csharp-preview/wiki/Installing-the-SDK)
-* [API Credentials](https://github.com/finbourne/lusid-sdk-cshsarp-preview/wiki/API-credentials)
+* [API Credentials](https://github.com/finbourne/lusid-sdk-csharp-preview/wiki/API-credentials)
 * [Running the tutorials](https://github.com/finbourne/lusid-sdk-csharp-preview/wiki/Running-the-tutorials)
 
 # Advanced
