@@ -11,3 +11,4 @@
 # Contributing
 
 * [Contributing guide](https://github.com/finbourne/lusid-sdk-csharp-preview/blob/master/docs/CONTRIBUTING.md)
+* [Configuring builds for PRs](https://github.com/finbourne/lusid-sdk-csharp-preview/wiki/builds-for-prs)
